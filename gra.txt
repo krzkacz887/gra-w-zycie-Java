@@ -1,0 +1,7 @@
+wilk 3 1
+czlowiek 9 6
+owca 2 1
+antylopa 9 1
+lis 3 9
+zolw 4 8
+zolw 9 5
